@@ -1,0 +1,20 @@
+{
+  "name": "interstellar-objects-animation",
+  "version": "1.0.0",
+  "description": "Interactive real-time 2D animation showing hyperbolic trajectories of interstellar objects",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "astronomy",
+    "animation",
+    "interstellar",
+    "hyperbolic-trajectories",
+    "oumuamua",
+    "borisov"
+  ],
+  "author": "",
+  "license": "MIT"
+}
