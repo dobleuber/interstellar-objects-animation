@@ -3,12 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Interstellar Objects Animation</title>
+    <title>3I/ATLAS — The Messenger from Another Star</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Interstellar Objects Trajectory Simulation</h1>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">3I/ATLAS — The Interstellar Visitor Crossing Our Sun</h1>
+            <p class="hero-subtitle">Discover the real story behind the third interstellar object ever detected — and why its journey is changing modern astronomy.</p>
+            
+            <div class="hero-highlights">
+                <div class="highlight-item">
+                    <span class="highlight-label">Discovered:</span>
+                    <span class="highlight-value">July 1, 2025 (ATLAS telescopes, Chile)</span>
+                </div>
+                <div class="highlight-item">
+                    <span class="highlight-label">Closest approach to Sun:</span>
+                    <span class="highlight-value">October 30, 2025</span>
+                </div>
+                <div class="highlight-item">
+                    <span class="highlight-label">Closest to Earth:</span>
+                    <span class="highlight-value">December 2025 (270 million km)</span>
+                </div>
+                <div class="highlight-item highlight-safe">
+                    <span class="highlight-value">✓ Not a threat — a once-in-a-lifetime opportunity for science</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animation Section -->
+    <section class="animation-section">
+        <div class="container">
+            <h2 class="section-title">Interactive Trajectory Simulation</h2>
         
         <div class="main-content">
             <canvas id="animationCanvas" width="1000" height="700"></canvas>
@@ -21,7 +49,7 @@
                     
                     <div class="speed-control">
                         <label for="speedSlider">Speed: <span id="speedValue">1.0</span>x</label>
-                        <input type="range" id="speedSlider" min="0.25" max="2" step="0.05" value="1.0">
+                        <input type="range" id="speedSlider" min="0.25" max="1.0" step="0.05" value="1.0">
                     </div>
                 </div>
                 
@@ -66,7 +94,250 @@
                 </div>
             </div>
         </div>
-    </div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="content-section introduction">
+        <div class="container">
+            <h2 class="section-title">A Messenger from the Stars</h2>
+            <p>On <strong>July 1, 2025</strong>, telescopes from the <strong>Asteroid Terrestrial-impact Last Alert System (ATLAS)</strong> spotted a faint moving dot crossing the Chilean desert sky. At first, it seemed like just another asteroid. But as astronomers tracked its motion, it became clear: this object wasn't from our Solar System. It was moving too fast, in too open a path, to be bound by the Sun's gravity.</p>
+            
+            <p>It was officially classified as <strong>3I/ATLAS</strong>, the third confirmed interstellar object to visit our cosmic neighborhood. Unlike its predecessors, it was detected early enough for telescopes around the world — and even space observatories — to study it in detail.</p>
+            
+            <p>While scientists celebrated a new chapter in planetary science, online speculation quickly took off — from alien probes to ancient prophecies. This page separates fact from fiction, showing what makes 3I/ATLAS a real wonder of interstellar science.</p>
+        </div>
+    </section>
+
+    <!-- Scientific Profile Section -->
+    <section class="content-section scientific-profile">
+        <div class="container">
+            <h2 class="section-title">Scientific Profile: Facts First</h2>
+            
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Property</th>
+                        <th>Approx. Value</th>
+                        <th>Meaning</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Type</strong></td>
+                        <td>Active comet</td>
+                        <td>Shows coma and tail — made of ice and rock</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Orbital eccentricity</strong></td>
+                        <td>~6.2</td>
+                        <td>A highly open, hyperbolic trajectory (definitely not bound to the Sun)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Speed</strong></td>
+                        <td>~58 km/s</td>
+                        <td>Much faster than any Solar System object</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Estimated nucleus size</strong></td>
+                        <td>0.4 – 20 km</td>
+                        <td>Larger than 1I/ʻOumuamua and 2I/Borisov</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Composition</strong></td>
+                        <td>Rich in CO₂, water vapor, CO, and nickel gas</td>
+                        <td>Indicates origin in a very cold, carbon-rich system</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <p class="source-note">🛰️ Sources: NASA, ESA, Hubble, James Webb, NOIRLab.</p>
+        </div>
+    </section>
+
+    <!-- Journey Section -->
+    <section class="content-section journey">
+        <div class="container">
+            <h2 class="section-title">Journey Through the Solar System</h2>
+            
+            <p>3I/ATLAS entered our Solar System from the direction of <strong>Sagittarius</strong>. Its closest approach to the Sun — known as the <strong>perihelion</strong> — occurred between <strong>October 29–30, 2025</strong>, just inside Mars' orbit. Even at its closest to Earth in December 2025, it remained nearly twice as far as the Sun is from us.</p>
+            
+            <p class="highlight-text">Its hyperbolic orbit means it came from the stars — and will never return.</p>
+        </div>
+    </section>
+
+    <!-- Chemical Composition Section -->
+    <section class="content-section composition">
+        <div class="container">
+            <h2 class="section-title">A Recipe from Another World</h2>
+            
+            <p>Spectroscopic data from the <strong>James Webb Space Telescope (JWST)</strong> revealed a chemical mix unlike any comet in our Solar System:</p>
+            
+            <div class="composition-grid">
+                <div class="composition-card">
+                    <div class="composition-icon">🧊</div>
+                    <h3>High CO₂-to-water ratio</h3>
+                    <p>Suggests formation in an extremely cold, carbon-rich region.</p>
+                </div>
+                
+                <div class="composition-card">
+                    <div class="composition-icon">💧</div>
+                    <h3>Presence of water, CO, and organic molecules</h3>
+                    <p>Confirms it's an icy body, but chemically unique.</p>
+                </div>
+                
+                <div class="composition-card">
+                    <div class="composition-icon">🪙</div>
+                    <h3>Nickel anomaly</h3>
+                    <p>Contains much more nickel than iron — a rare feature that likely reflects a different stellar nursery, not artificial alloying.</p>
+                </div>
+            </div>
+            
+            <p class="highlight-text">Scientists now call 3I/ATLAS part of a new frontier: <strong>interstellar archaeology</strong> — studying the chemistry of other planetary systems through the visitors that pass by ours.</p>
+        </div>
+    </section>
+
+    <!-- Debunking Myths Section -->
+    <section class="content-section myths">
+        <div class="container">
+            <h2 class="section-title">Debunking the Myths</h2>
+            
+            <p>Misinformation about 3I/ATLAS spread fast. Here's what science actually says:</p>
+            
+            <div class="myth-grid">
+                <div class="myth-card">
+                    <div class="myth-header">
+                        <div class="myth-icon">🛸</div>
+                        <h3 class="myth-claim">"It's an alien ship."</h3>
+                    </div>
+                    <p class="myth-fact"><strong>False.</strong> There's zero sign of propulsion or course correction — its motion follows pure gravity.</p>
+                </div>
+                
+                <div class="myth-card">
+                    <div class="myth-header">
+                        <div class="myth-icon">🔥</div>
+                        <h3 class="myth-claim">"The tail points toward the Sun — that's a thruster!"</h3>
+                    </div>
+                    <p class="myth-fact">The anti-tail of 3I/ATLAS is likely a true sunward jet, caused by differences in sublimation temperatures of its ices (like CO₂ and H₂O). These variations create geyser-like vents that eject large dust grains toward the Sun — a natural process, not propulsion.</p>
+                </div>
+                
+                <div class="myth-card">
+                    <div class="myth-header">
+                        <div class="myth-icon">⚙️</div>
+                        <h3 class="myth-claim">"It's made of industrial nickel alloy."</h3>
+                    </div>
+                    <p class="myth-fact">The unusual nickel/iron ratio reflects chemistry from another star system, not manufacturing.</p>
+                </div>
+                
+                <div class="myth-card">
+                    <div class="myth-header">
+                        <div class="myth-icon">📡</div>
+                        <h3 class="myth-claim">"It's sending Fibonacci-coded radio pulses."</h3>
+                    </div>
+                    <p class="myth-fact">No verified signal exists. The viral "1420 MHz Fibonacci" claim was a social media hoax.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beyond Sensationalism Section -->
+    <section class="content-section teaching">
+        <div class="container">
+            <h2 class="section-title">Beyond Sensationalism: What 3I/ATLAS Really Teaches Us</h2>
+            
+            <p>3I/ATLAS isn't a threat or a mystery — <strong>it's a gift of science</strong>. Each interstellar object gives us a free sample from another solar system. Studying their chemical "fingerprints" helps us understand how different stars form planets — and whether our Solar System is ordinary or rare.</p>
+            
+            <p>Soon, the <strong>Vera C. Rubin Observatory</strong> in Chile will scan the entire sky every few nights, likely discovering dozens of interstellar objects each year. That means we're on the verge of turning single encounters into a whole new science of galactic chemistry.</p>
+        </div>
+    </section>
+
+    <!-- Conclusion Section -->
+    <section class="content-section conclusion">
+        <div class="container">
+            <h2 class="section-title">The Power of Critical Curiosity</h2>
+            
+            <p>The 3I/ATLAS story is more than the tale of a comet — it's a reminder that real wonder doesn't need exaggeration. Science thrives on evidence, transparency, and open collaboration, not clickbait or prophecy.</p>
+            
+            <p class="highlight-text">This interstellar traveler challenges us to look beyond the noise, to stay curious, and to trust in the power of observation to reveal the universe as it truly is.</p>
+        </div>
+    </section>
+
+    <!-- Sources Section -->
+    <section class="content-section sources">
+        <div class="container">
+            <h2 class="section-title">Sources and References</h2>
+            
+            <ul class="sources-list">
+                <li><a href="https://m.economictimes.com/news/international/global-trends/what-is-interstellar-comet-3i/atlas-the-rare-visionary-object-approaching-sun-in-a-few-days-10-points/articleshow/124781831.cms" target="_blank" rel="noopener">What is Interstellar comet 3I/ATLAS, the rare object approaching Sun in a few days? 10 points</a></li>
+                
+                <li><a href="https://www.esa.int/Science_Exploration/Space_Science/Comet_3I_ATLAS_frequently_asked_questions" target="_blank" rel="noopener">Comet 3I/ATLAS – frequently asked questions - ESA</a></li>
+                
+                <li><a href="https://en.wikipedia.org/wiki/Interstellar_object" target="_blank" rel="noopener">Interstellar object - Wikipedia</a></li>
+                
+                <li><a href="https://en.wikipedia.org/wiki/3I/ATLAS" target="_blank" rel="noopener">3I/ATLAS - Wikipedia</a></li>
+                
+                <li><a href="https://news.northeastern.edu/2025/09/08/3i-atlas-comet-interstellar-traveler/" target="_blank" rel="noopener">Comet or alien spaceship? An astrophysicist explains what we know about interstellar traveler 3I/Atlas - Northeastern Global News</a></li>
+                
+                <li><a href="https://noirlab.edu/public/news/noirlab2522/" target="_blank" rel="noopener">Gemini North Observes Comet 3I/ATLAS - NOIRLab</a></li>
+                
+                <li><a href="https://science.nasa.gov/solar-system/comets/3i-atlas/" target="_blank" rel="noopener">Comet 3I/ATLAS - NASA Science</a></li>
+                
+                <li><a href="https://www.skyatnightmagazine.com/news/3i-atlas-not-aliens" target="_blank" rel="noopener">No, our Solar System's interstellar visitor is not 'aliens'. Here's the science to prove it</a></li>
+                
+                <li><a href="https://www.space.com/astronomy/comets/you-wont-see-interstellar-comet-3i-atlas-zoom-closest-to-the-sun-on-oct-30-but-these-spacecraft-will" target="_blank" rel="noopener">You won't see interstellar comet 3I/ATLAS zoom closest to the sun on Oct. 30 — but these spacecraft will | Space</a></li>
+                
+                <li><a href="https://esahubble.org/images/heic2509a/" target="_blank" rel="noopener">3I/ATLAS - ESA/Hubble</a></li>
+                
+                <li><a href="https://www.skyatnightmagazine.com/news/3i-atlas-neil-gehrels-swift-water-detection" target="_blank" rel="noopener">'Major breakthrough' at interstellar comet as scientists make unexpected detection</a></li>
+                
+                <li><a href="https://arxiv.org/html/2507.02757v1" target="_blank" rel="noopener">Discovery and Preliminary Characterization of a Third Interstellar Object: 3I/ATLAS - arXiv</a></li>
+                
+                <li><a href="https://www.planetary.org/articles/where-do-3i-atlas-and-other-interstellar-visitors-come-from" target="_blank" rel="noopener">Where do 3I/ATLAS and other interstellar visitors come from? - The Planetary Society</a></li>
+                
+                <li><a href="https://www.space.com/astronomy/comets/awakening-an-interstellar-wanderer-surprising-nickel-detection-in-comet-3i-atlas" target="_blank" rel="noopener">Awakening an interstellar wanderer: Surprising nickel detection in Comet 3I/ATLAS | Space</a></li>
+                
+                <li><a href="https://avi-loeb.medium.com/a-recap-of-the-anomalies-of-3i-atlas-on-the-day-of-its-closest-approach-to-mars-6c2949fb16ab" target="_blank" rel="noopener">A Recap of the Anomalies of 3I/ATLAS on the Day of Its Closest Approach to Mars - Avi Loeb</a></li>
+                
+                <li><a href="https://timesofindia.indiatimes.com/science/did-nostradamus-predicted-3i/atlas-rare-interstellar-object-approaches-earth-in-2025-sparking-scientific-and-prophecy-speculation/articleshow/124800372.cms" target="_blank" rel="noopener">Did Nostradamus predicted 3I/ATLAS? Rare interstellar object approaches Earth in 2025, sparking scientific and prophecy speculation</a></li>
+                
+                <li><a href="https://timesofindia.indiatimes.com/science/3i/atlas-nears-earth-on-29-october-2025-rare-interstellar-comet-has-stunned-scientists-with-cosmic-secrets-tips-to-watch-and-related-faqs/articleshow/124890859.cms" target="_blank" rel="noopener">3I/ATLAS nears Earth on 29 October 2025: Rare interstellar comet has stunned scientists with cosmic secrets; tips to watch and related FAQs</a></li>
+                
+                <li><a href="https://m.economictimes.com/news/international/global-trends/us-news-manhattan-sized-interstellar-comet-3i/atlas-emits-mysterious-metal-alloy-never-seen-on-earth-claims-harvard-scientist/articleshow/124758334.cms" target="_blank" rel="noopener">Manhattan-sized interstellar comet 3I/ATLAS produces mysterious metal alloy never seen on Earth, claims Harvard scientist</a></li>
+                
+                <li><a href="https://timesofindia.indiatimes.com/science/what-is-3i/atlas-the-comet-thats-breaking-all-the-solar-system-rules/articleshow/124867983.cms" target="_blank" rel="noopener">What IS 3I/ATLAS: The Comet that's breaking all the solar system rules</a></li>
+                
+                <li><a href="https://m.economictimes.com/news/international/global-trends/us-news-interstellar-comet-3i/atlas-stuns-scientists-again-new-images-reveal-giant-jet-blasting-toward-the-sun/articleshow/124780318.cms" target="_blank" rel="noopener">Interstellar Comet 3I/ATLAS stuns scientists again: New images reveal giant jet blasting toward the Sun. Is it a threat to Earth?</a></li>
+                
+                <li><a href="https://timesofindia.indiatimes.com/science/take-vacations-before-october-29-harvard-astrophysicist-warns-as-3i/atlas-sparks-debate-over-possible-artificial-origin/articleshow/124732839.cms" target="_blank" rel="noopener">"Take vacations before October 29!": Harvard astrophysicist warns as 3I/ATLAS sparks debate over possible artificial origin</a></li>
+                
+                <li><a href="https://avi-loeb.medium.com/preliminary-anomalies-of-3i-atlas-79339f64a39f" target="_blank" rel="noopener">Preliminary Anomalies of 3I/ATLAS - Avi Loeb</a></li>
+                
+                <li><a href="https://m.economictimes.com/news/international/us/will-interstellar-comet-3i/atlas-hit-earth-what-nasa-avi-loeb-nostradamus-and-baba-vanga-have-predicted/articleshow/124848054.cms" target="_blank" rel="noopener">Will interstellar comet 3I/ATLAS hit Earth? What NASA, Avi Loeb, Nostradamus and Baba Vanga have predicted</a></li>
+                
+                <li><a href="https://m.economictimes.com/news/international/us/nostradamus-predicted-3i-atlas-arrival-centuries-ago-scientists-and-prophecy-collide-in-2025-heres-what-was-foretold-about-interstellar-object-timing-trajectory-and-unusual-features-harvard-astrophysicist-avi-loeb-fireball-from-the-cosmos/articleshow/124743552.cms" target="_blank" rel="noopener">Nostradamus predicted 3I ATLAS arrival centuries ago? Scientists and Prophecy Collide in 2025</a></li>
+                
+                <li><a href="https://m.economictimes.com/news/new-updates/8-13-8-5-13-8-3i/atlas-reportedly-sending-this-mysterious-pulse-sequence-and-heres-what-people-are-saying-about-its-hidden-meaning/articleshow/124899762.cms" target="_blank" rel="noopener">8-13-8-5-13-8: 3I/ATLAS reportedly sending this mysterious pulse sequence and here's what people are saying about its hidden meaning</a></li>
+                
+                <li><a href="https://www.reddit.com/r/space/comments/1ogkpln/is_3iatlas_something_to_worry_about/" target="_blank" rel="noopener">Is 3I/ATLAS something to worry about : r/space - Reddit</a></li>
+                
+                <li><a href="https://m.economictimes.com/news/international/global-trends/us-news-interstellar-comet-3i/atlas-will-reach-its-closest-point-to-sun-this-week-is-earth-is-in-danger-check-details/articleshow/124862154.cms" target="_blank" rel="noopener">Interstellar comet 3I/ATLAS will reach its closest point to Sun this week. Is Earth is in danger? Check details</a></li>
+                
+                <li><a href="https://timesofindia.indiatimes.com/science/scientists-call-3i/atlas-a-rare-black-swan-object-as-astronomers-watch-its-strange-path-and-possible-alien-clues/articleshow/124832711.cms" target="_blank" rel="noopener">Scientists call 3I/ATLAS a rare "Black Swan" object as astronomers watch its strange path and possible alien clues</a></li>
+                
+                <li><a href="https://m.economictimes.com/news/international/us/comet-3i/atlas-predecessors-1i/oumuamua-and-2i/borisov-a-comparison-of-the-only-3-interstellar-objects-which-passed-our-solar-system/articleshow/124356778.cms" target="_blank" rel="noopener">Comet 3I/ATLAS' predecessors, 1I/ʻOumuamua, and 2I/Borisov: a comparison of the only 3 interstellar objects which passed our Solar System</a></li>
+                
+                <li><a href="https://m.economictimes.com/news/new-updates/noted-theoretical-physicist-says-the-world-will-know-if-there-are-aliens-in-three-days-from-today/articleshow/124828398.cms" target="_blank" rel="noopener">Noted theoretical physicist says the world will know if there are aliens in three days from today</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>An educational project about interstellar objects and critical thinking in astronomy.</p>
+            <p>Data sources: NASA, ESA, NOIRLab, James Webb Space Telescope</p>
+        </div>
+    </footer>
     
     <script src="animation.js"></script>
 </body>
